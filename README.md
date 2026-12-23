@@ -49,6 +49,8 @@ streamlit run app.py
 
 ## 📸 Project Preview
 
+![AI Resume Analyzer Dashboard](dashboard.png)
+
 ![AI Resume Analyzer Dashboard](screenshot.png)
 
 Add your dashboard screenshot here.
