@@ -1,102 +1,60 @@
 # 📄 AI Resume Analyzer
 
-An AI-powered Resume Analyzer built using Python and Streamlit that helps users analyze their resumes and compare them with job descriptions to understand how well their skills match a particular job role.
+An AI-powered Resume Analyzer built using Python and Streamlit that helps users evaluate their resumes based on a given job description.
 
 ## 🚀 Features
 
-- 📁 Upload Resume in PDF format.
-- 🤖 AI-powered Resume Analysis.
-- 🎯 Compare Resume with Job Description.
-- 📊 Analyze skills and identify missing keywords.
-- 📜 View Previous Analysis History.
-- 🔐 Database Integration.
-- 🛠️ Admin Dashboard.
-- 🖥️ Interactive Streamlit User Interface.
+- Upload Resume in PDF format
+- Extract text from PDF resumes
+- Compare resume with job description
+- Analyze matching skills and missing keywords
+- Generate resume improvement suggestions
+- User-friendly Streamlit interface
+- Analysis History
 
 ## 🛠️ Technologies Used
 
 - Python
 - Streamlit
 - PyMuPDF
-- SQLite
+- NLP
 - Pandas
-- HTML & CSS
+- SQLite
 
-## 📂 Project Structure
+## ⚙️ Installation
 
-```text
-AI-Resume-Analyzer/
-│
-├── app.py
-├── database.py
-├── resume_analyzer.py
-├── requirements.txt
-│
-├── pages/
-│   ├── 1_Resume_Analyzer.py
-│   ├── 2_Analysis_History.py
-│   ├── 3_About.py
-│   └── 4_Admin_Dashboard.py
-│
-└── .gitignore
-```
-
-## ⚙️ Installation & Setup
-
-### 1. Clone Repository
+1. Clone the repository:
 
 ```bash
 git clone https://github.com/shreyamagarr/AI-Resume-Analyzer.git
 ```
 
-### 2. Navigate to Project
+2. Navigate to the project folder:
 
 ```bash
 cd AI-Resume-Analyzer
 ```
 
-### 3. Create Virtual Environment
-
-```bash
-python -m venv venv
-```
-
-### 4. Activate Environment
-
-Windows:
-
-```bash
-venv\Scripts\activate
-```
-
-### 5. Install Dependencies
+3. Install dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 6. Run Application
+4. Run the application:
 
 ```bash
 streamlit run app.py
 ```
 
-## 🎯 Project Objective
+## 📸 Project Preview
 
-The main objective of this project is to simplify the resume evaluation process by analyzing uploaded resumes and comparing them with job descriptions, helping job seekers identify skill gaps and improve their resumes.
+Add your dashboard screenshot here.
 
 ## 👩‍💻 Developed By
 
-**Shreya Magar**
+Shreya Magar
 
-AI Resume Analyzer – Python & Streamlit Mini Project.
+## 🎯 Project Objective
 
-## ⭐ Support
-
-If you like this project, don't forget to give it a star!
-
-## 📸 Project Screenshots
-
-### Dashboard
-
-![AI Resume Analyzer Dashboard](screenshots/dashboard.png)
+To help job seekers improve their resumes by identifying relevant skills, missing keywords, and areas for improvement based on job descriptions.
