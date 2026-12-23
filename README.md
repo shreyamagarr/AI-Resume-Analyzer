@@ -94,3 +94,9 @@ AI Resume Analyzer – Python & Streamlit Mini Project.
 ## ⭐ Support
 
 If you like this project, don't forget to give it a star!
+
+## 📸 Project Screenshots
+
+### Dashboard
+
+![AI Resume Analyzer Dashboard](screenshots/dashboard.png)
